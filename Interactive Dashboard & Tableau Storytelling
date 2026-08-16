@@ -1,0 +1,71 @@
+Q1. Explain the difference between a Tableau Dashboard and a Tableau Story Point. Give two healthcare-related use cases.
+
+Answer:
+
+A Tableau Dashboard is a single screen that combines multiple visualizations to monitor and analyze data. It is mainly used for interactive analysis and quick comparison of different healthcare metrics.
+
+A Tableau Story Point is a sequence of visualizations or dashboards arranged in a specific order to present a data-driven narrative. It is mainly used to explain trends, findings, or insights step-by-step.
+
+Difference:
+
+Dashboard → focuses on exploring and comparing data on one screen.
+Story Point → focuses on presenting insights as a sequence or story.
+
+Healthcare use cases:
+
+Dashboard: A hospital management dashboard can show patient count, treatment cost, average length of stay, patient outcomes, and department performance together.
+Story Point: A healthcare analyst can create a story showing how patient outcomes change across departments, diagnoses, treatment types, and regions to explain the reasons behind critical or recovered patient outcomes.
+
+
+
+Q2. What are actions in Tableau? Explain how Filter Action can help hospital management analyze patient data.
+
+Answer:
+
+Tableau Actions are interactive features that allow users to interact with one visualization and automatically affect another visualization. They make dashboards more interactive and easier to explore.
+
+A Filter Action allows users to select a value in one chart and filter other charts based on that selection.
+
+Healthcare example:
+A hospital management dashboard may contain charts for patient count, treatment cost, diagnosis, and outcomes. If the manager selects the Cardiology department in one chart, a Filter Action can automatically filter the other charts to show only Cardiology patients.
+
+This helps management analyze:
+
+* Patient treatment costs by department.
+* Common diagnoses in a selected department.
+* Patient outcomes such as Recovered, Critical, or Under Treatment.
+* Patient demographics such as gender and age group.
+
+Thus, Filter Actions allow hospital managers to quickly drill into specific departments or patient groups and make better decisions.
+
+
+
+Ques 10 :
+
+1. Which department generates the highest treatment cost?
+
+Ans 1:
+Neurology generates the highest total treatment cost among the departments.
+
+2. Which region has more critical patients?
+
+Ans 2 :
+West region has the highest number of critical patients.
+
+3. What business decisions can hospital management take from these insights?
+
+Ans3 :
+Hospital management can:
+
+Allocate more budget and resources to the Neurology department because it has the highest treatment cost.
+Ensure the West region has enough doctors, beds, medicines, and emergency facilities to handle the higher number of critical patients.
+Analyze the reasons behind high treatment costs and look for ways to improve cost efficiency.
+Use the doctor-performance analysis to identify doctors handling high-value treatments and plan staffing and workload allocation accordingly.
+
+
+Conclusion :
+
+Neurology has the highest treatment cost, while the West region has more critical patients. Management can use these insights to allocate resources efficiently, 
+strengthen critical-care facilities in high-risk regions, and control treatment costs.
+
+
